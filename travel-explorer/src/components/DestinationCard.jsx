@@ -33,10 +33,6 @@ function DestinationCard({ destination, onDelete }) {
         <Link className="edit-btn" to={`/edit-destination/${destination.id}`}>
           Edit
         </Link>
-
-
-
-
         <button className="delete-btn" onClick={() => onDelete(destination.id)}>
           Delete
         </button>
